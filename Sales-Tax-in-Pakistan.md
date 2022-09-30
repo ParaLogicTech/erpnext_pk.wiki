@@ -1,4 +1,3 @@
-# Sales Tax in Pakistan
 Sales tax in Pakistan is administered by the [Federal Board of Revenue](https://www.fbr.gov.pk/sales-tax-basics/51148/101149) under the [Sales Tax Act of 1990](https://www.fbr.gov.pk/categ/sales-tax-act/301) which sets the law relating to the levy of a tax on the sale, importation, exportation, production, manufacture or consumption of goods.
 
 - Sales tax on goods
