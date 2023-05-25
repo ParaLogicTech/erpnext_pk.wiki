@@ -6,7 +6,7 @@ Sales tax in Pakistan is administered by the [Federal Board of Revenue](https://
 - Sales tax on services (levied by the provincial tax authority)
 
 ## Standard rates
-The **standard rate of sales tax on goods** is 17%.  However, this may vary (up, down or zero) in specified cases. Certain goods are exempt from sales tax. A **further tax** at the rate of 3% (with certain exceptions) is chargeable on the supply of goods to persons who have not obtained sales tax registration.
+The **standard rate of sales tax on goods** is 18%.  However, this may vary (up, down or zero) in specified cases. Certain goods are exempt from sales tax. A **further tax** at the rate of 3% (with certain exceptions) is chargeable on the supply of goods to persons who have not obtained sales tax registration.
 
 **Sales tax on services** is levied and administered separately by each province. The rate varies from 13 percent to 16 percent depending upon the province i.e. Sindh, Punjab, Khyber Pakhtunkhwa and Baluchistan as well as Islamabad Capital Territory. This may further go down for specified services in specific province.
 
